@@ -8,7 +8,7 @@ import java.util.concurrent.TimeUnit
 
 object ApiConfig {
     // base url
-    private const val BASE_URL = "http://192.168.18.194/project_tes/adit/api/"
+    private const val BASE_URL = "http://192.168.1.6/project_tes/adit/api/"
 
     fun getApiService(): ApiInterface {
         val loggingInterceptor = HttpLoggingInterceptor().apply {
